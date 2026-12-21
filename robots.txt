@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flavien-baldacci.github.io/Portfolio-Flavien-/sitemap.xml
